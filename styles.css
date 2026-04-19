@@ -1,0 +1,109 @@
+html {
+    background-color: rgb(44, 44, 44);
+}
+
+body {
+    background-color: black;
+    max-width: 600px;
+    margin: 0px auto;
+}
+
+
+header {
+    background-color: rgb(45, 49, 52);
+    padding: 10px 18px 0 18px;
+    margin: 20px 0 0 0;
+    border-radius: 20px 20px 0px 0px;
+}
+
+main {
+    background-color: brown;
+    color: pink;
+    padding: 18px;
+    margin: 0px;
+    border-radius: 0px 0px 20px 20px;
+}
+
+h1 {
+    color: yellow;
+    font-family: "UnifrakturMaguntia", serif;
+    margin: 0 0 10px 0;
+}
+
+
+h2 {
+    color: rgb(152, 255, 152);
+    font-family: "UnifrakturMaguntia", serif;
+    margin: 0px;
+}
+
+.site-nav {
+    background-color: rebeccapurple;
+    list-style-type: none;
+    
+    display:flex;
+        align-items:center;
+        align-content: center;
+        justify-content: space-around;
+
+    margin: 18px 0 0 0;
+    padding: 0px;
+}
+
+.tab {
+    background-color: cornflowerblue;
+    color: aliceblue;
+    
+    display: flex;
+    flex: 1 1 0;
+    display: block;
+   
+    padding: 12px 28px;
+    border-radius: 8px 8px 0 0;
+    text-decoration: none;
+    }
+        
+.tab-current {
+    background-color: blue;
+    
+    display: block;
+    
+    padding: 12px 28px;
+    border-radius: 8px 8px 0 0;
+}
+
+.tab:hover {
+    background-color: red;
+
+    display: block;
+
+    padding: 12px 28px;
+    border-radius: 8px 8px 0 0;
+    text-decoration: none;
+}
+        
+
+.spam {
+    background-color: blueviolet; 
+    color: brown;
+    
+    display: inline-block;
+
+    padding: 6px 12px;
+    border-radius: 8px;
+
+    font-family: monospace;
+    font-size: 75%;
+}
+
+a:hover {
+    color: black;
+}
+
+a {
+    color: aliceblue;
+}
+
+a:visited {
+    color: aliceblue;
+}
